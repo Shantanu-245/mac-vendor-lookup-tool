@@ -86,11 +86,13 @@ Edge cases confirmed working:
 
 ## Project structure
 
+```
 mac-vendor-lookup-tool/
-├── mac_lookup.py # main tool (CLI, lookup, classification, export)
-├── requirements.txt # Python dependencies
-├── sample_macs.txt # example input for testing
+├── mac_lookup.py       # main tool (CLI, lookup, classification, export)
+├── requirements.txt    # Python dependencies
+├── sample_macs.txt     # example input for testing
 └── README.md
+```
 
 ## Possible extensions
 
