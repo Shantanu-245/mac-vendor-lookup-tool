@@ -1,0 +1,10 @@
+# Sample MAC addresses for testing the lookup tool
+3C:5A:B4:12:34:56
+B8:27:EB:AA:BB:CC
+00:1A:11:22:33:44
+FC:FB:FB:11:22:33
+D4:61:9D:00:11:22
+AC:DE:48:00:00:00
+02:00:00:11:22:33
+not-a-mac-address
+E4:5F:01:AA:BB:CC
